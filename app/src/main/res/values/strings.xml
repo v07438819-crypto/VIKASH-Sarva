@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Atmanand School</string>
+    <string name="school_full_name">Swami Atmanand Excellence School</string>
+    <string name="school_short_tagline">Govt. English Medium School • Knowledge, Character &amp; Excellence</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="school_info_title">School Info &amp; Contact</string>
+</resources>

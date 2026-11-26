@@ -1,0 +1,6 @@
+{
+  "name": "Atmanand School",
+  "description": "Modern school management app for Swami Atmanand Excellence School students and teachers with notices, class-wise timetable, subject PDFs, practice quizzes, and school contact info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
